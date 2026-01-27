@@ -1,3 +1,7 @@
 <resources>
     <string name="app_name">TempConverter</string>
+    <string name="f_label">Fahrenheit:</string>
+    <string name="c_label">Celsius:</string>
+    <string name="convert_button">Convert</string>
+    <string name="temp_hint">Enter a temperature</string>
 </resources>
